@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Biographie - Maalamalu Fitialeata</title>
+</head>
+<body>
+  <h1>Biographie de Maalamalu Fitialeata</h1>
+
+  <h2>À propos de moi</h2>
+  <p>
+    Je m’appelle <strong>Maalamalu Fitialeata</strong>, j’ai <strong>18 ans</strong>.<br>
+    Je suis d’origine <strong>wallisienne et futunienne</strong>, et je vis en <strong>Nouvelle-Calédonie</strong>.
+  </p>
+
+  <h2>Parcours scolaire</h2>
+  <p>
+    J’ai d’abord suivi la filière <strong>mercatique</strong>, puis je me suis réorienté en
+    <strong>SIG (Systèmes d’Information de Gestion)</strong> au <strong>lycée Dick Ukeiwe</strong>.
+  </p>
+
+  <h2>Passion</h2>
+  <p>
+    Ma plus grande passion est le <strong>montage vidéo</strong>.  
+    Je crée et produis des <strong>AMV (Anime Music Video)</strong>, aussi appelés <em>edits</em>, 
+    que je partage sur les réseaux sociaux.
+  </p>
+
+  <h2>Mes réseaux</h2>
+  <ul>
+    <li><a href="https://www.youtube.com/@ASHURA.VFX_" target="_blank">YouTube</a></li>
+    <li><a href="https://www.tiktok.com/@ashura.vfx" target="_blank">TikTok</a></li>
+    <li><a href="https://www.instagram.com/ashura.ed" target="_blank">Instagram</a></li>
+  </ul>
+
+  <footer>
+    <p>© 2025 - Maalamalu Fitialeata | ASHURA.VFX_</p>
+  </footer>
+</body>
+</html>
